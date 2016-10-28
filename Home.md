@@ -2,15 +2,20 @@ This document outlines development practices and design patterns used in Tiny La
 
 We use [tlplib](https://github.com/tinylabproductions/tlplib) to provide a lot of data structures and utilities mentioned in this document.
 
-## Philosophy
-
-* [[Boilerplate]]
-
 ## Data Structures
 
-* [[Data Struct]]
+* [[Option]]
+* [[Either]]
+* [[Try]]
+* [[Lazy]]
+* [[Future]]
+* [[Validation]]
 * [[Tuples]]
+* [[Data Struct]]
 
-## Game Development Specifics
+## Principles
 
+* [[Boilerplate]]
+* [[Functional Programming]]
+* [[Reactive Extensions]]
 * [[Garbage Collection]]
