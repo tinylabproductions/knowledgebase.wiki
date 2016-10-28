@@ -13,6 +13,10 @@ We use [tlplib](https://github.com/tinylabproductions/tlplib) to provide a lot o
 * [[Tuples]]
 * [[Data Struct]]
 
+## Design Patters
+
+* [[MonoBehavior.Init]]
+
 ## Principles
 
 * [[Boilerplate]]
