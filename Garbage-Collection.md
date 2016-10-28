@@ -55,6 +55,7 @@ This can be improved.
 
 ```csharp
     IEnumerator flicker() {
+      // 1
       var sprites = gameObject.GetComponentsInChildren<SpriteRenderer>();
       if (sprites.nonEmpty()) {
         var originalColor = sprites[0].color;
@@ -73,11 +74,12 @@ This can be improved.
     }
 ```
 
-Now this code allocates from 0 to 1 objects, which is a lot less. Of course if we fix the bug, then it looks like:
+Now this code allocates from 1 to 2 objects, which is a lot less. Of course if we fix the bug, then it looks like:
 
 
 ```csharp
     IEnumerator flicker() {
+      // 1
       var sprites = gameObject.GetComponentsInChildren<SpriteRenderer>();
       if (sprites.nonEmpty()) {
         // 1
