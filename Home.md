@@ -11,6 +11,6 @@ We use [tlplib](https://github.com/tinylabproductions/tlplib) to provide a lot o
 * [[Data Struct]]
 * [[Tuples]]
 
-## Game Development specifics
+## Game Development Specifics
 
 * [[Garbage Collection]]
