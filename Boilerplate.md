@@ -1,6 +1,8 @@
-[Wikipedia](https://en.wikipedia.org/wiki/Boilerplate_code) defines boilerplate as `In computer programming, boilerplate code or boilerplate refers to sections of code that have to be included in many places with little or no alteration.`
+[Wikipedia](https://en.wikipedia.org/wiki/Boilerplate_code) defines boilerplate as:
+> In computer programming, boilerplate code or boilerplate refers to sections of code that have to be included in many places with little or no alteration.
 
-We tend to add additional meaning to the term: boilerplate is code that does not add additional meaning to the code.
+We tend to add additional meaning to the term: 
+> Boilerplate is code that does not add additional meaning to the codebase.
 
 ## Examples of Boilerplate
 
