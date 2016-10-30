@@ -4,14 +4,19 @@ We use [tlplib](https://github.com/tinylabproductions/tlplib) to provide a lot o
 
 ## Data Structures
 
+* [[Unit]]
 * [[Option]]
 * [[Either]]
+* [[These]]
+* [[OneOf]]
 * [[Try]]
 * [[Lazy]]
 * [[Future]]
 * [[Validation]]
 * [[Tuples]]
 * [[Data Struct]]
+* [[Immutable Collections]]
+* [[SList]]
 
 ## Principles
 
