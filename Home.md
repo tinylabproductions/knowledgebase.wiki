@@ -15,6 +15,7 @@ We use [tlplib](https://github.com/tinylabproductions/tlplib) to provide a lot o
 
 ## Principles
 
+* [[Communicating Developer Intent]]
 * [[Partial Initialization]]
 * [[Boilerplate]]
 * [[Functional Programming]]
