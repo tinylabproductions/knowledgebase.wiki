@@ -13,13 +13,14 @@ We use [tlplib](https://github.com/tinylabproductions/tlplib) to provide a lot o
 * [[Tuples]]
 * [[Data Struct]]
 
-## Design Patterns
-
-* [[MonoBehavior.Init]]
-
 ## Principles
 
+* [[Partial Initialization]]
 * [[Boilerplate]]
 * [[Functional Programming]]
 * [[Reactive Extensions]]
 * [[Garbage Collection]]
+
+## Design Patterns
+
+* [[MonoBehavior.Init]]
