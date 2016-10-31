@@ -9,6 +9,7 @@ We use [tlplib](https://github.com/tinylabproductions/tlplib) to provide a lot o
 
 ## Principles
 
+* [[DRY]] - Don't Repeat Yourself
 * [[Communicating Developer Intent]]
 * [[Partial Initialization]]
 * [[Boilerplate]]
