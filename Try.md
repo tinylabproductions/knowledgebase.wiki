@@ -24,4 +24,4 @@ Try<double> potentiallyDangerous =
 
 ### Extraction
 
-`fold`, `voidFold`, `isSuccess`, `isError`, `value`, `exception`, `getOrThrow`, `__unsafeGet`, `__unsafeException`.
+One of following methods: `fold`, `voidFold`, `isSuccess`, `isError`, `value`, `exception`, `getOrThrow`, `__unsafeGet`, `__unsafeException`.
