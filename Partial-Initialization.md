@@ -64,7 +64,7 @@ See [[MonoBehavior.Init]].
 
 ### But sometimes you NEED partial initialization!
 
-Not really. There are always solutions to it. Usually there are two scenarios.
+Not really. There are always solutions to it. Lets take a look at typical scenarios.
 
 #### Cyclical references
 
@@ -101,7 +101,3 @@ human = new Human(dog);
 ```
 
 Yes, you have a bit of a mess in the creation site, but your usage sites are clear and simple.
-
-#### Partial object construction
-
-TBD
