@@ -4,7 +4,7 @@ We use [tlplib](https://github.com/tinylabproductions/tlplib) to provide a lot o
 
 ## Code Style
 
-* [[Namespace naming]]
+* [[Namespace Naming]]
 
 ## Data Structures
 
