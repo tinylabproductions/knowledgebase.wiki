@@ -30,6 +30,8 @@ public class Person {
     public Person add(Person a1, Person a2) => new Person(a1.age + a2.age);
     public Person subtract(Person a1, Person a2) => new Person(a1.age - a2.age);
     public Person fromInt(Person i) => new Person(i);
+ 
+    // other methods may follow in the newer versions of Numeric
   }
 }
 
