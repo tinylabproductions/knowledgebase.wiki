@@ -58,6 +58,10 @@ var enemyManager = new EnemyManager(waves: 100, enemiesPerWave: 10);
 runTheGame(enemyManager);
 ```
 
+### MonoBehaviors
+
+See [[MonoBehavior.Init]].
+
 ### But sometimes you NEED partial initialization!
 
 Not really. There are always solutions to it. Usually there are two scenarios.
