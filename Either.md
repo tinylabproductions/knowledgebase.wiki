@@ -78,7 +78,10 @@ foreach (var rightSide in returnEither()) {
 // When you need to compute a value and need to handle both cases.
 var value = returnEither().fold(leftSide => 100, rightSide => 9000);
 // When you just need to execute a side-effect on both cases.
-returnEither().voidFold(leftSide => doSomething(leftSide), rightSide => doSomethingElse(rightSide));
+returnEither().voidFold(
+  leftSide => doSomething(leftSide), 
+  rightSide => doSomethingElse(rightSide)
+);
 ```
 
 If you need more performance you can use:
