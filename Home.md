@@ -7,6 +7,15 @@ We use [tlplib](https://github.com/tinylabproductions/tlplib) to provide a lot o
 * [[Namespace Naming]]
 * [[Library Project Namespaces]]
 
+## Principles
+
+* [[Communicating Developer Intent]]
+* [[Partial Initialization]]
+* [[Boilerplate]]
+* [[Functional Programming]]
+* [[Reactive Extensions]]
+* [[Garbage Collection]]
+
 ## Data Structures
 
 * [[Unit]]
@@ -27,15 +36,6 @@ We use [tlplib](https://github.com/tinylabproductions/tlplib) to provide a lot o
 
 * [[Typeclass]]
 * [[Numeric]]
-
-## Principles
-
-* [[Communicating Developer Intent]]
-* [[Partial Initialization]]
-* [[Boilerplate]]
-* [[Functional Programming]]
-* [[Reactive Extensions]]
-* [[Garbage Collection]]
 
 ## Design Patterns
 
