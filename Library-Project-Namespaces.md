@@ -1,0 +1,3 @@
+Library projects like TLPLib, TLPGame or others should have their own namespace, that starts with [reverse company domain name](http://softwareengineering.stackexchange.com/questions/180353/why-do-so-many-namespaces-start-with-com).
+
+For example `com.tinylabproductions.new_library`. Due to historical reasons TLPLib has namespace `com.tinylabproductions.TLPLib`, but we prefer [snake case](Namespace Naming) now.
