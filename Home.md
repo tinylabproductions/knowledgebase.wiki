@@ -22,6 +22,11 @@ We use [tlplib](https://github.com/tinylabproductions/tlplib) to provide a lot o
 * [[Immutable Collections]]
 * [[SList]]
 
+## Typeclasses
+
+* [[What is a Typeclass?]]
+* [[Numeric]]
+
 ## Principles
 
 * [[Communicating Developer Intent]]
