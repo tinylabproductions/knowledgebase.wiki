@@ -2,6 +2,8 @@ C# manages memory automatically with [garbage collection](https://msdn.microsoft
 
 The problem with GC in games is that GC can take a lot of time (tens or hundreds of milliseconds). And if we're running a game in 60 FPS, we only have 16.6(6)ms for each frame in which we have to run all scripts, calculate physics and render graphics. For now all Unity GC implementations run in one frame, so if GC kicks in your frame processing time can jump from 10ms to 40ms. And 40ms is ~2.5 frames not rendered, which is a visible stutter in otherwise smooth gameplay.
 
+General philosophy here is: when writing code, avoid unnecessary allocations if that does not mean that you would need to write not-so-correct or long and tedious code. It is quite common in software engineering projects to not have one particular performance or garbage bottleneck in one place, but to have the problem spread out all over the codebase, so by having "don't waste allocations" mindset, we avoid this problem.
+
 C# has [value types](https://msdn.microsoft.com/en-us/library/s1ax56ch.aspx) and [reference types](https://msdn.microsoft.com/en-us/library/490f96s2.aspx) that are managed by GC differently.
 
 In a nutshell:
