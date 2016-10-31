@@ -2,6 +2,10 @@ This document outlines development practices and design patterns used in Tiny La
 
 We use [tlplib](https://github.com/tinylabproductions/tlplib) to provide a lot of data structures and utilities mentioned in this document.
 
+## Code Style
+
+* [[Namespace naming]]
+
 ## Data Structures
 
 * [[Unit]]
@@ -30,3 +34,8 @@ We use [tlplib](https://github.com/tinylabproductions/tlplib) to provide a lot o
 ## Design Patterns
 
 * [[MonoBehavior.Init]]
+
+## Various Tidbits
+
+* [Generic Struct Boxing](http://stackoverflow.com/a/3033357/935259)
+* [foreach Boxing](http://stackoverflow.com/questions/18718399/every-iteration-of-every-foreach-loop-generated-24-bytes-of-garbage-memory/18718829#18718829)
