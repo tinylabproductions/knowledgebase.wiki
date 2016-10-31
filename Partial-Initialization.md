@@ -101,3 +101,7 @@ human = new Human(dog);
 ```
 
 Yes, you have a bit of a mess in the creation site, but your usage sites are clear and simple.
+
+#### Partial object construction
+
+TBD
