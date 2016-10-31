@@ -5,6 +5,7 @@ We use [tlplib](https://github.com/tinylabproductions/tlplib) to provide a lot o
 ## Code Style
 
 * [[Namespace Naming]]
+* [[Library Project Namespaces]]
 
 ## Data Structures
 
