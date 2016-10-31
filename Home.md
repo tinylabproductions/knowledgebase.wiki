@@ -24,7 +24,7 @@ We use [tlplib](https://github.com/tinylabproductions/tlplib) to provide a lot o
 
 ## Typeclasses
 
-* [[What is a Typeclass?]]
+* [[Typeclass]]
 * [[Numeric]]
 
 ## Principles
