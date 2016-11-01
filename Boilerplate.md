@@ -20,7 +20,9 @@ public class Boilerplatey {
 
   // GOOD: less visual noise
   [SerializeField] protected float 
-    speed = 10, height = 20, weigth = 30;
+    speed = 10, 
+    height = 20, 
+    weigth = 30;
 
   // BAD: explicit private modifier doesn't give additional information
   private string secretCode;
