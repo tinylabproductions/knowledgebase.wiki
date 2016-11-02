@@ -1,0 +1,3 @@
+MonoBehaviours in Unity have a bunch of magic methods, that are invoked via reflection if they have a right name, signature and you have required components attached to the game object.
+
+To ease usage of those methods and make sure you do not spend 3 hours debugging something, because you wrote `OnCollisionEnter(Collider)` and not `OnCollisionEnter(Collision)`, extend your MonoBehaviours with interfaces that start with `IMB_`.
