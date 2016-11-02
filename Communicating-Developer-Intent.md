@@ -2,7 +2,7 @@ Work In Progress
 
 ### Do not confuse other developers
 
-Take a look at this [[Data Struct]].
+Take a look at this [[Data Struct]]:
 
 ```csharp
   public struct ReferenceError {
