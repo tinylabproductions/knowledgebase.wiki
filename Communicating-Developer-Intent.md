@@ -68,7 +68,7 @@ The question is - should we be able to do it? If we get a `Player` reference som
 
 If your philosophy when writing code is to use public fields everywhere, you are going to have a hard time knowing whether something is meant to be manipulated or stuff will break (perhaps in subtle ways) after you change it.
 
-Therefore it is always better to only expose the API we intend to use:
+Therefore it is always better to only expose the API we intend to use (unless we're writing a [[Binding]]):
 
 ```csharp
 public class Player : MonoBehavior {
