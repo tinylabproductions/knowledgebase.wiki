@@ -93,6 +93,13 @@ public class Player : MonoBehavior {
 }
 ```
 
-This is more code, but now when we get a reference to `Player` we know what we can do and what we can not. We are sure not to break something when working with `Player` object. 
+This is more code, but now when we get a reference to `Player` we know what we can do and what we can not.
+
+The allowed operations are:
+* Setting the HP text.
+* Swapping the `Gun` or changing its properties.
+* Operating with `Helper`s, but not changing their list. This is enforced using [[Immutable Collections]].
+
+We are sure not to break something when working with `Player` object. 
 
 And if we need to do something that this class does not support currently, we go and change it, having in mind that we're doing changes that might break something, so we are extra careful.
