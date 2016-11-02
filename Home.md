@@ -15,6 +15,7 @@ Following notation is used throughout this wiki:
 
 ## Code Style
 
+* [[General Style]]
 * [[Using var]]
 * [[Handling Warnings]]
 * [[Namespace Naming]]
