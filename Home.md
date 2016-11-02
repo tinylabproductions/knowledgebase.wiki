@@ -59,7 +59,7 @@ Following notation is used throughout this wiki:
 ## Design Patterns
 
 * [[Binding]]
-* [[MonoBehavior.Init]]
+* [[MonoBehaviour.Init]]
 
 ## Various Tidbits
 
