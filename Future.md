@@ -171,8 +171,9 @@ public void onRaceComplete() {
 
 Contrary to other future implementations, futures we have in tlplib do not handle errors at all.
 
-Other implementations automatically catch errors and this is what we used to do (having `#onComplete` that took `Act<Try<A>>`, `#onSuccess` that took `Act<A>` and `#onFailure` that took `Act<Exception>`). However this introduces problems:
-* You never know if your future completed successfully. We noticed that usually we are only worried about success cases and only used `#onSuccess` and errors went silently ignored.
+Other implementations automatically catch errors and this is what we used to do (having `void onComplete(Act<Try<A>> act)`, `void onSuccess(Act<A> act)` and `void onFailure(Act<Exception> act)`). However this introduces problems:
+* Because all futures handle errors you never know if the future can error out and you are supposed to handle it or not. It's basically [[Either]] all over again.
+* We noticed that usually we are only worried about success cases and only used `#onSuccess` and errors went silently ignored.
 * We then tried to add some kind of automagical error handling to the futures where errors were unhandled, but ultimately it is very hard to do - what exactly should be done?
 
 So now if error occurs, you get an exception thrown in your main thread. That's it. If you want it handled gracefully, have a `Future<Try<A>>` and `Future<Either<A, B>>`. This has a benefit of explicitly [communicating to other developers](Communicating Developer Intent) that this future might fail and they should handle it. We even defined `#onSuccess` and `#onFailure` for those types.
