@@ -2,6 +2,13 @@ This document outlines development practices and design patterns used in Tiny La
 
 We use [tlplib](https://github.com/tinylabproductions/tlplib) to provide a lot of data structures and utilities mentioned in this document.
 
+## Legend
+
+* `#foo` is instance method named `foo`.
+* `Player#foo` is instance method of `Player` named `foo`.
+* `.foo` is static method named `foo`.
+* `Player.foo` is static method of `Player` named `foo`.
+
 ## Code Style
 
 * [[Using var]]
