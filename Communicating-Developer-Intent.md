@@ -60,8 +60,8 @@ public class Player : MonoBehavior {
 }
 ```
 
-Should all fields be public in this class? First, lets see what we can do we a public field:
-* We can read its value (and if the value is mutable, then change it).
+Should all fields be public in this class? First, lets see what we can do with a public field:
+* We can read its value (and if the value is mutable, then change its properties).
 * We can change its value.
 
 The question is - should we be able to do it? If we get a `Player` reference somewhere in the code and do `player.gun = new RocketLauncher();` - will this work fine or will something break? What about if we do `player.helpers.Remove(0);`? This is the problem with mutability - exposing internal structures can wreak havoc if someone decides to mess with them in runtime.
@@ -72,8 +72,6 @@ Therefore it is always better to only expose the API we intend to use (unless we
 
 ```csharp
 public class Player : MonoBehavior {
-  // Compiler doesn't know that Unity will populate this private field
-  // via reflection, so we need to disable the warnings.
 #pragma warning disable 649
   // Not meant to be accessed directly
   [SerializeField] Text _hp;
