@@ -14,6 +14,7 @@ Following notation is used throughout this wiki:
 ## Code Style
 
 * [[Using var]]
+* [[Handling Warnings]]
 * [[Namespace Naming]]
 * [[Library Project Namespaces]]
 
