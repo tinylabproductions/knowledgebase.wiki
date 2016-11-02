@@ -42,7 +42,7 @@ Is it DRY? No. Lets improve it.
 
 After the changes we have no code repetition. The code is simpler to understand and change as you don't have to wonder where else some responsibility is defined.
 
-The biggest DRY benefit is *that once you've found a place that handles things you can be sure that it is the only place you need to worry about*.
+The biggest DRY benefit is **that once you've found a place that handles things you can be sure that it is the only place you need to worry about**.
 
 If it wasn't the case, you or other developer would probably forget about other places where the same thing is handled and not change them. This would lead to bugs, because the behavior would differ depending which implementation is called.
 
