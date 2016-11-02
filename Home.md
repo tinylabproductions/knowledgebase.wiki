@@ -33,6 +33,10 @@ We use [tlplib](https://github.com/tinylabproductions/tlplib) to provide a lot o
 * [[Data Struct]]
 * [[Immutable Collections]]
 * [[SList]]
+* [[IObservable]]
+* [[Subject]]
+* [[RxRef]]
+* [[RxVal]]
 
 ## Typeclasses
 
