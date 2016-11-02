@@ -1,4 +1,12 @@
-Work In Progress
+# !!! Work In Progress !!!
+
+[John Woods once wrote](http://www.goodreads.com/quotes/248194-always-code-as-if-the-guy-who-ends-up-maintaining):
+
+> Always code as if the guy who ends up maintaining your code will be a violent psychopath who knows where you live.
+
+Truth be told, that violent psychopath might be you, looking at the code after a year or two.
+
+Always write code with this principle in mind: **code should directly express what are you trying to do**.
 
 ### Do not confuse other developers
 
