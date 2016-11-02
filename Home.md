@@ -2,6 +2,8 @@ This document outlines development practices and design patterns used in Tiny La
 
 We use [tlplib](https://github.com/tinylabproductions/tlplib) to provide a lot of data structures and utilities mentioned in this document.
 
+This is not a bible. Discussion is welcome and encouraged. If you have better ideas and arguments to support them - we are listening. If you need clarification on something - you are welcome to ask as well.
+
 ## Legend
 
 Following notation is used throughout this wiki:
