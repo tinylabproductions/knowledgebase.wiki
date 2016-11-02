@@ -4,6 +4,8 @@ We use [tlplib](https://github.com/tinylabproductions/tlplib) to provide a lot o
 
 ## Legend
 
+Following notation is used throughout this wiki:
+
 * `#foo` is instance method named `foo`.
 * `Player#foo` is instance method of `Player` named `foo`.
 * `.foo` is static method named `foo`.
