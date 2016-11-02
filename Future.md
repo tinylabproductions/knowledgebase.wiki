@@ -1,6 +1,6 @@
 `Future<A>` is a container that **might** provide a value of type `A` some time in the future.
 
-Futures are excellent in modelling asynchronous operations and untangling event callback spaghetti.
+Futures are excellent in modeling asynchronous operations and untangling event callback spaghetti.
 
 Event based code that looks like this:
 
