@@ -101,3 +101,74 @@ The allowed operations are:
 We are sure not to break something when working with `Player` object. 
 
 And if we need to do something that this class does not support currently, we go and change it, having in mind that we're doing changes that might break something, so we are extra careful.
+
+### Use appropriate data types
+
+Developers are lazy. And that is a good thing. However all too often they fall into a trap of their own laziness an not writing proper data types is one of those times.
+
+My colleague [Bartosz Witkowski](http://like-a-boss.net/about-me.html) has written an excellent post about [why using the right type matters](http://like-a-boss.net/2014/05/11/using-the-right-type.html).
+
+In addition I'll show an example in C#.
+
+When dealing with in-app purchases, each product is assigned a [SKU](https://en.wikipedia.org/wiki/Stock_keeping_unit). And those SKUs differ between platforms: App Store, Google Play, etc. If you're using other services, they might have their own SKUs as well. Usually all SKUs are strings.
+
+```csharp
+public class SKUs {
+   public readonly string googlePlaySku, appStoreSku, externalServiceSku;
+}
+```
+
+Now if we have some class somewhere that work on those SKUs:
+
+```csharp
+public class ExternalService {
+  public string transformSku(string sku) => ...;
+}
+```
+
+Do you have any idea what is transformed into what? Well, you might say, you just need to use better names and/or add comments!
+
+Sure, lets do that.
+
+```csharp
+public class ExternalService {
+  // returns google play sku
+  public string transformSku(string externalServiceSku) => ...;
+}
+```
+
+Better? Nope. Compiler does not care about comments on variable names. So this is still possible: `useAppStoreSku(external.transformSku(googlePlaySku))`. This code compiles just fine, but will probably explode or fail silently in weird ways in runtime.
+
+The right approach here is to introduce a proper [[Data Struct]] with one field for each data type.
+
+```csharp
+// Without equality or ToString for brevity.
+public struct GooglePlaySku { 
+  public readonly string sku;
+  public GooglePlaySku(string sku) { this.sku = sku; }
+}
+public struct AppStoreSku { 
+  public readonly string sku;
+  public AppStoreSku(string sku) { this.sku = sku; }
+}
+public struct ExternalServiceSku { 
+  public readonly string sku;
+  public ExternalServiceSku(string sku) { this.sku = sku; }
+}
+```
+
+Now we have them statically typed and can use them safely making sure the compiler will catch any mistakes.
+
+```csharp
+public class SKUs {
+   public readonly GooglePlaySku googlePlaySku;
+   public readonly AppStoreSku appStoreSku;
+   public readonly ExternalServiceSku externalServiceSku;
+}
+
+public class ExternalService {
+  public GooglePlaySku transformSku(ExternalServiceSku sku) => ...;
+}
+```
+
+No comments are needed and `useAppStoreSku(external.transformSku(googlePlaySku))` will result in a compilation error.
