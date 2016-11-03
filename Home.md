@@ -66,3 +66,4 @@ Following notation is used throughout this wiki:
 
 * [Generic Struct Boxing](http://stackoverflow.com/a/3033357/935259)
 * [foreach Boxing](http://stackoverflow.com/questions/18718399/every-iteration-of-every-foreach-loop-generated-24-bytes-of-garbage-memory/18718829#18718829)
+* [[Caching Material/Animator/Shader Properties]]
