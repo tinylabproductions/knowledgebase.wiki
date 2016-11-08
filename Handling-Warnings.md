@@ -22,29 +22,13 @@ public class Player : MonoBehavior {
 }
 ```
 
-Also, if you assign a default value to the field, ReSharper will gladly tell you that the field can be converted to readonly field or constant, which we know is not true.
-
-```csharp
-public class Player : MonoBehavior {
-#pragma warning disable 649
-  [SerializeField] Text _hp;
-  // This can be changed via Unity editor, but ReSharper doesn't know that.
-  [SerializeField] int hp = 10;
-#pragma warning restore 649
-}
-```
-
-For that it is best to just [define a surround template in ReSharper](https://www.jetbrains.com/help/resharper/2016.2/Creating_a_Surround_Template.html)
+It is best to just [define a surround template in ReSharper](https://www.jetbrains.com/help/resharper/2016.2/Creating_a_Surround_Template.html) and install [Unity plugin for ReSharper](https://github.com/JetBrains/resharper-unity).
 
 ```
 #region Unity Serialized Fields
-
 #pragma warning disable 649
-// ReSharper disable FieldCanBeMadeReadOnly.Local, ConvertToConstant.Local
 $SELECTION$
-// ReSharper enable FieldCanBeMadeReadOnly.Local, ConvertToConstant.Local
 #pragma warning restore 649
-
 #endregion
 ```
 
