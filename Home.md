@@ -13,6 +13,10 @@ Following notation is used throughout this wiki:
 * `.foo` is static method named `foo`.
 * `Player.foo` is static method of `Player` named `foo`.
 
+## Tooling
+
+* [Unity plugin for ReSharper](https://github.com/JetBrains/resharper-unity)
+
 ## Code Style
 
 * [[General Style]]
