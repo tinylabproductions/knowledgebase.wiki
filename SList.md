@@ -2,7 +2,7 @@
 
 As it is a mutable struct, it should be used with care when passing around. For example:
 
-```
+```csharp
 var l = SList4.create(1, 2, 3);
 removeLastElement(l);
 // l is not actually changed, because we have passed a copy of l into `removeLastElement`.
