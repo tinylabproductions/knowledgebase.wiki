@@ -172,3 +172,32 @@ public class ExternalService {
 ```
 
 No comments are needed and `useAppStoreSku(external.transformSku(googlePlaySku))` will result in a compilation error.
+
+### Disallow invalid parameters
+
+Lets say we have a component that has some sprites and each sprite should be disabled when hp is equal to some number.
+
+You might write this:
+
+```csharp
+[SerializeField] SpriteRenderer[] sprites;
+[SerializeField] int[] onHpDisable;
+```
+
+If length of both arrays is not the same, the code does not work.
+
+The problem is that even though parameters come in pairs, this is not encoded in the type system and it is possible to enter erroneous data.
+
+Better solution would be:
+
+```csharp
+[Serializable]
+struct DisableSpriteOnHp {
+  [SerializeField] SpriteRenderer sprite;
+  [SerializeField] int hp;
+}
+
+[SerializeField] DisableSpriteOnHp[] disableSpriteOnHp;
+```
+
+This way we make it impossible to have an error by mismatching array lengths.
