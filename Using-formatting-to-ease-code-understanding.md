@@ -63,7 +63,7 @@ Or
     }
 ```
 
-VS
+vs:
 
 ```csharp
     public DailyReward getDailyRewardByDay(int day) => new DailyReward(
