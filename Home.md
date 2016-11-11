@@ -33,6 +33,7 @@ Following notation is used throughout this wiki:
 * [[Communicating Developer Intent]]
 * [[Partial Initialization]]
 * [[Boilerplate]]
+* [[Use intermediate structures]]
 * [[Functional Programming]]
 * [[Reactive Extensions]]
 * [[Garbage Collection]]
@@ -64,6 +65,8 @@ Following notation is used throughout this wiki:
 
 ## Design Patterns
 
+* [[Communicating between scripts]]
+* [[Refering to tags/scenes/resources from code]]
 * [[MonoBehaviour Callback Interfaces]]
 * [[Binding]]
 * [[MonoBehaviour.Init]]
