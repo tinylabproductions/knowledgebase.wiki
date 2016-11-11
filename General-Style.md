@@ -36,4 +36,42 @@ namespace Assets.Code.menus {
     // indentation level as their opening line
   }
 }
-``
+```
+
+#### Use empty lines to signify logical groups
+
+Bad:
+
+```csharp
+    public FKRsStateModel(IRxVal<bool> incentivizedAdAvailable, TLPAnalytics analytics) {
+      gameCoins = new GameCoinsModel(incentivizedAdAvailable);
+
+      dailyRewardsModel = new DailyRewardsModel(analytics);
+
+      gameFreeBoxes = new GameFreeBoxesModel();
+
+      DConsole.instance.onShow += dc => {
+        var r = dc.registrarFor(nameof(FKRsStateModel));
+        r.register("Add coins", () => gameCoins.coins += 2500);
+        r.register("Remove Coins", () => gameCoins.coins -= 2500);
+      };
+    }
+```
+
+Good:
+
+```csharp
+    public FKRsStateModel(IRxVal<bool> incentivizedAdAvailable, TLPAnalytics analytics) {
+      // Assigning readonly fields
+      gameCoins = new GameCoinsModel(incentivizedAdAvailable);
+      dailyRewardsModel = new DailyRewardsModel(analytics);
+      gameFreeBoxes = new GameFreeBoxesModel();
+
+      // Setting up DConsole.
+      DConsole.instance.onShow += dc => {
+        var r = dc.registrarFor(nameof(FKRsStateModel));
+        r.register("Add coins", () => gameCoins.coins += 2500);
+        r.register("Remove Coins", () => gameCoins.coins -= 2500);
+      };
+    }
+```
