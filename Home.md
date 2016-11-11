@@ -20,6 +20,7 @@ Following notation is used throughout this wiki:
 ## Code Style
 
 * [[General Style]]
+* [[Using formatting to ease code understanding]]
 * [[Using var]]
 * [[Naming boolean parameters in call sites]]
 * [[Do not duplicate meaning in names]]
