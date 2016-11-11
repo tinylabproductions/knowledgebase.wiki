@@ -34,6 +34,7 @@ Following notation is used throughout this wiki:
 * [[Partial Initialization]]
 * [[Boilerplate]]
 * [[Use intermediate structures]]
+* [[Cover minimal ground]]
 * [[Functional Programming]]
 * [[Reactive Extensions]]
 * [[Garbage Collection]]
