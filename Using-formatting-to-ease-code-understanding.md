@@ -53,6 +53,30 @@ And then we clean up the formatting a bit:
 
 Which one is easier to read?
 
+Or 
+
+```csharp
+    public DailyReward getDailyRewardByDay(int day) {
+      return day % 5 == 0 ? 
+        new DailyReward(Either<DailyReward.CoinReward, DailyReward.BoxReward>.Right(new DailyReward.BoxReward(day / 5))) :
+        new DailyReward(Either<DailyReward.CoinReward, DailyReward.BoxReward>.Left(new DailyReward.CoinReward(75*day)));
+    }
+```
+
+VS
+
+```csharp
+    public DailyReward getDailyRewardByDay(int day) => new DailyReward(
+      day % 5 == 0 
+        ? Either<DailyReward.CoinReward, DailyReward.BoxReward>.Right(
+          new DailyReward.BoxReward(day / 5)
+        ) 
+        : Either<DailyReward.CoinReward, DailyReward.BoxReward>.Left(
+          new DailyReward.CoinReward(75 * day)
+        )
+    );
+```
+
 Next time you are writing code - ask yourself: is not sparing 5 extra seconds for formatting a block of code really worth all the hassles it is going to cause? For my reviewer, which will write comments on my merge request; for my peers, which will have to read the code and reformat it to make it more understandable.
 
 Write pretty code. Don't be a bastard.
