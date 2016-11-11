@@ -22,6 +22,7 @@ Following notation is used throughout this wiki:
 * [[General Style]]
 * [[Using var]]
 * [[Naming boolean parameters in call sites]]
+* [[Do not duplicate meaning in names]]
 * [[Handling Warnings]]
 * [[Namespace Naming]]
 * [[Library Project Namespaces]]
