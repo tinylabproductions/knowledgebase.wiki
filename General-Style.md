@@ -12,7 +12,9 @@ namespace Assets.Code.menus {
     GameObject privateObj;
 
     public string name => "some string";
-    public string calculateName() => $"today my name is {DateTime.Now}";
+    // We'd use $"today my name is {DateTime.Now}", but github syntax highlighter 
+    // goes bonkers
+    public string calculateName() => "today my name is " + DateTime.Now;
 
     public string reallyLongMethod(
       string stringArgument, int integerArgument, Baz bazArgument,
