@@ -1,4 +1,4 @@
-```csharp
+```C#
 using UnityEngine;
 
 // brackets are on the same line
@@ -12,9 +12,7 @@ namespace Assets.Code.menus {
     GameObject privateObj;
 
     public string name => "some string";
-    // We'd use $"today my name is {DateTime.Now}", but github syntax highlighter 
-    // goes bonkers
-    public string calculateName() => "today my name is " + DateTime.Now;
+    public string calculateName() => $"today my name is {DateTime.Now}";
 
     public string reallyLongMethod(
       string stringArgument, int integerArgument, Baz bazArgument,
