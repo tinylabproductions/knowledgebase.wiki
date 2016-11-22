@@ -103,3 +103,7 @@ Now this code allocates from 1 to 2 objects, which is a lot less. Of course if w
 ```
 
 Which adds 1 additional allocation, but we can live with that given that the code is correct.
+
+### Object pooling
+
+TBD
