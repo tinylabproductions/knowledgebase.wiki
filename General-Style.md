@@ -75,3 +75,23 @@ Good:
       };
     }
 ```
+
+#### Explicitly group logical groups
+
+```csharp
+        if (
+          fi.IsPublic && !fi.hasAttribute<NonSerializedAttribute>()
+          || fi.IsPrivate && fi.hasAttribute<SerializeField>()
+        )
+```
+
+Is equivalent to:
+
+```csharp
+        if (
+          (fi.IsPublic && !fi.hasAttribute<NonSerializedAttribute>())
+          || (fi.IsPrivate && fi.hasAttribute<SerializeField>())
+        )
+```
+
+But the latter is clearer and you don't have to do mental gymnastics with operator precedence in your head to figure out what is going on.
