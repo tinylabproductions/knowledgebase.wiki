@@ -31,6 +31,7 @@ Following notation is used throughout this wiki:
 ## Principles
 
 * [[DRY]] - Don't Repeat Yourself
+* [[SRP]] - Single Responsibility Principle
 * [[Communicating Developer Intent]]
 * [[Partial Initialization]]
 * [[Boilerplate]]
