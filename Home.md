@@ -72,6 +72,7 @@ Following notation is used throughout this wiki:
 * [[MonoBehaviour Callback Interfaces]]
 * [[Binding]]
 * [[MonoBehaviour.Init]]
+* [[Closing over local scope]]
 
 ## Various Tidbits
 
