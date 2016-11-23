@@ -31,7 +31,7 @@ Following notation is used throughout this wiki:
 ## Principles
 
 * [[DRY]] - Don't Repeat Yourself
-* [[Single Responsibility Principle]]
+* [Single Responsibility Principle](https://en.wikipedia.org/wiki/Single_responsibility_principle)
 * [[Communicating Developer Intent]]
 * [[Partial Initialization]]
 * [[Boilerplate]]
