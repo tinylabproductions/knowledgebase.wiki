@@ -16,6 +16,8 @@ public class PlayUIBinding : MonoBehaviour {
 }
 ```
 
+Usually you attach this binding to a prefab, setting the field values in Unity Editor.
+
 Then you can use it in some other script:
 
 ```csharp
@@ -34,6 +36,28 @@ public class PlayController {
   public void stopPlaying() {
     // Clean up binding.
     binding.gameObject.SetActive(false);
+  }
+}
+```
+
+We usually just nest bindings one into another, until you hit a main script, which starts the game:
+
+```csharp
+public class UIsBinding : MonoBehaviour {
+  [NotNull] public PlayUIBinding playUI;
+  [NotNull] public LevelSelectUIBinding levelSelect;
+}
+
+public class GameBinding : MonoBehaviour {
+  [NotNull] public UIsBinding uis;
+  [NotNull] public WorldsBinding worlds;
+}
+
+public class Main : MonoBehaviour, IMB_Start {
+  [NotNull] public GameBinding gameData;
+
+  public void Start() {
+    // Game entry point
   }
 }
 ```
