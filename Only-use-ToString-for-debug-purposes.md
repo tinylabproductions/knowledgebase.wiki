@@ -37,6 +37,15 @@ new Uri($"{s(url)}?{s(fetchUrlQs)}")
 new Uri(s(url) + "?" + s(fetchUrlQs))
 ```
 
+Another use case is converting from other types to string parameters:
+
+```csharp
+    public IDictionary<string, string> flurryParams() =>
+      FlurryEvent.createEmptyParams()
+        .addAnd("network", network.name())
+        .addAnd("success", s(success));
+```
+
 It does not look as nice, but is a lot more safer and the compiler will catch a bug if you change out `string` with some other type which might not have a sensible string representation. 
 
 `s` static method has overloads for all the primitive types, objects implementing `IStr` interface (structs can safely implement it without boxing, thanks to the special opcode, see wiki contents) or custom objects for which `Str<A>` [[typeclass]] is provided.
