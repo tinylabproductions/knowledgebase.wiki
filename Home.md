@@ -68,6 +68,7 @@ Following notation is used throughout this wiki:
 
 ## Design Patterns
 
+* [[Only use ToString for debug purposes]]
 * [[Communicating between scripts]]
 * [[Refering to tags, scenes & resources from code]]
 * [[MonoBehaviour Callback Interfaces]]
