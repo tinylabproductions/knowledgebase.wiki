@@ -27,9 +27,9 @@ It is best to just [define a surround template in ReSharper](https://www.jetbrai
 ```
 #region Unity Serialized Fields
 #pragma warning disable 649
-// ReSharper disable NotNullMemberIsNotInitialized, FieldCanBeMadeReadOnly.Local
+// ReSharper disable NotNullMemberIsNotInitialized, FieldCanBeMadeReadOnly.Local, ConvertToConstant.Local
 $SELECTION$
-// ReSharper restore NotNullMemberIsNotInitialized, FieldCanBeMadeReadOnly.Local
+// ReSharper restore NotNullMemberIsNotInitialized, FieldCanBeMadeReadOnly.Local, ConvertToConstant.Local
 #pragma warning restore 649
 #endregion
 ```
